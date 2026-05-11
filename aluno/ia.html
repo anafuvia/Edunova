@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>IA Educacional | EduNova</title>
+
+  <link rel="stylesheet" href="../css/dashboard.css">
+
+</head>
+
+<body>
+
+  <div class="sidebar">
+
+    <h2>EduNova</h2>
+
+    <nav>
+
+      <a href="dashboard.html">Dashboard</a>
+      <a href="materias.html">Matérias</a>
+      <a href="aulas.html">Aulas</a>
+      <a href="ia.html" class="active">IA</a>
+
+    </nav>
+
+  </div>
+
+  <main class="main">
+
+    <h1>IA Educacional</h1>
+
+    <div class="ia-container">
+
+      <input
+        type="text"
+        id="pergunta"
+        placeholder="Digite sua dúvida..."
+      >
+
+      <button onclick="perguntarIA()">
+        Perguntar
+      </button>
+
+      <div id="resposta" class="resposta-box">
+
+        A resposta da IA aparecerá aqui.
+
+      </div>
+
+    </div>
+
+  </main>
+
+  <script src="../js/ia.js"></script>
+
+</body>
+
+</html>

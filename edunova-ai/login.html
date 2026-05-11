@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Login | EduNova</title>
+
+  <link rel="stylesheet" href="../css/auth.css">
+
+</head>
+
+<body>
+
+  <div class="login-container">
+
+    <div class="login-box">
+
+      <h1>Entrar</h1>
+
+      <input
+        type="email"
+        placeholder="Email"
+        id="email"
+      >
+
+      <input
+        type="password"
+        placeholder="Senha"
+        id="senha"
+      >
+
+      <select id="tipoUsuario">
+
+        <option value="aluno">Aluno</option>
+        <option value="professor">Professor</option>
+
+      </select>
+
+      <button onclick="login()">
+        Entrar
+      </button>
+
+      <p class="auth-link">
+        Não possui conta?
+        <a href="cadastro.html">
+          Criar conta
+        </a>
+      </p>
+
+    </div>
+
+  </div>
+
+  <script src="../js/auth.js"></script>
+
+</body>
+
+</html>
